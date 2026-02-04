@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="toursmModelStoreContainer" CdmEntityContainer="toursmEntities">
+    <EntitySetMapping Name="bookings">
+      <EntityTypeMapping TypeName="toursmModel.booking">
+        <MappingFragment StoreEntitySet="booking">
+          <ScalarProperty Name="date" ColumnName="date" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+          <ScalarProperty Name="name" ColumnName="name" />
+          <ScalarProperty Name="travelerNo" ColumnName="travelerNo" />
+          <ScalarProperty Name="idcard" ColumnName="idcard" />
+          <ScalarProperty Name="tripid" ColumnName="tripid" />
+          <ScalarProperty Name="phone" ColumnName="phone" />
+          <ScalarProperty Name="email" ColumnName="email" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="customers">
+      <EntityTypeMapping TypeName="toursmModel.customer">
+        <MappingFragment StoreEntitySet="customer">
+          <ScalarProperty Name="email" ColumnName="email" />
+          <ScalarProperty Name="name" ColumnName="name" />
+          <ScalarProperty Name="password" ColumnName="password" />
+          <ScalarProperty Name="adress" ColumnName="adress" />
+          <ScalarProperty Name="phone" ColumnName="phone" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="guids">
+      <EntityTypeMapping TypeName="toursmModel.guid">
+        <MappingFragment StoreEntitySet="guids">
+          <ScalarProperty Name="Id" ColumnName="Id" />
+          <ScalarProperty Name="name" ColumnName="name" />
+          <ScalarProperty Name="image" ColumnName="image" />
+          <ScalarProperty Name="language" ColumnName="language" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Trips">
+      <EntityTypeMapping TypeName="toursmModel.Trip">
+        <MappingFragment StoreEntitySet="Trips">
+          <ScalarProperty Name="time" ColumnName="time" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+          <ScalarProperty Name="tripplace" ColumnName="tripplace" />
+          <ScalarProperty Name="godate" ColumnName="godate" />
+          <ScalarProperty Name="comingdate" ColumnName="comingdate" />
+          <ScalarProperty Name="travelmethod" ColumnName="travelmethod" />
+          <ScalarProperty Name="traveldes" ColumnName="traveldes" />
+          <ScalarProperty Name="tiketprice" ColumnName="tiketprice" />
+          <ScalarProperty Name="hotel" ColumnName="hotel" />
+          <ScalarProperty Name="city" ColumnName="city" />
+          <ScalarProperty Name="image" ColumnName="image" />
+          <ScalarProperty Name="type" ColumnName="type" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="opins">
+      <EntityTypeMapping TypeName="toursmModel.opin">
+        <MappingFragment StoreEntitySet="opin">
+          <ScalarProperty Name="opin1" ColumnName="opin" />
+          <ScalarProperty Name="name" ColumnName="name" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+  </EntityContainerMapping>
+</Mapping>

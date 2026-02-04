@@ -1,0 +1,36 @@
+﻿@model toursm.Models.allproject
+
+@{
+    Layout = "~/Views/Shared/_LayoutHome.cshtml";
+}
+
+
+<div class="container">
+    <div class="row">
+        <div class="col-md-7">
+            <h3 class="white_font">How it's Works</h3>
+            <p class="white_font">adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud</p>
+        </div>
+        <div class="col-md-5">
+        </div>
+    </div>
+    <div class="row">
+        @foreach (var item in Model.triplists)
+        {
+
+            <div class="col-md-4">
+                <img class="margin_top_30 img-responsive" height="200" width="400" src="@Url.Content(item.image)" alt="#" />
+                <h3 class="blog_head">
+                    من @item.city الى @item.tripplace
+                    </h3>
+                <center>
+                    <a href="../Home/tripdetials?tripid=@item.Id&email=@Model.email" class="btn btn-danger">تفاصيل الرحلة</a>
+                </center>  
+                <br />
+                    @*من <h3 class="blog_head">@item.city</h3> الى <h3 class="blog_head">@item.tripplace</h3>*@
+</div>
+
+
+        }
+    </div>
+    </div>

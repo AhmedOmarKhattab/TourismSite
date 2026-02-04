@@ -1,0 +1,77 @@
+﻿@model toursm.Models.allproject
+
+@{
+    Layout = "~/Views/Shared/_LayoutHome.cshtml";
+}
+
+
+
+<div class="container-fluid py-5" dir="rtl" >
+    <div class="container pt-5 pb-3"dir="rtl">
+        <div class="text-center mb-3 pb-3" dir="rtl">
+            <h6 class="text-primary text-uppercase" style="letter-spacing: 5px;">Booking</h6>
+        </div>
+        <div class="row" dir="rtl">
+            @if (Model.booklists.Count == 0)
+            {
+                <h1 align="right">لا توجد حجوزات  شركة بلو اسكاى ترحب بكم و نتمنى ان الخدمات المقدمة تكون نالت اعجابكم </h1>
+            }
+            else
+            {
+                foreach (var item in Model.booklists)
+                {
+
+                    <div class="alert alert-primary" role="alert">
+                        <h5 align="center" class="mb-2">رقم الرحلة: @item.tripid</h5>
+                        <h5 align="center" class="mb-2">أسم صاحب الحجز: @item.name</h5>
+                        <h5 align="center" class="mb-2">رقم الهاتف: @item.phone</h5>
+                        <h5 align="center" class="mb-2">الرقم القومى: @item.idcard</h5>
+                        <h5 align="center" class="mb-2">عدد المسافرين : @item.travelNo</h5>
+                        <center><a href="~/Home/deletebooking?bookid=@item.Id&&email=@Model.email" class="btn btn-danger">الغاء الحجز</a></center>
+                    </div>
+
+                }
+                <hr />
+                <div class="containerr">
+
+                    <div class="bg-white mb-3" style="padding: 30px;" dir="rtl">
+                        <h4 align="center" class="text-uppercase mb-4" style="letter-spacing: 5px;">بيانات الدفع</h4>
+                        <h4 align="center" class="text-uppercase mb-4" style="letter-spacing: 5px;"> الدفع من خلال الفيزا</h4>
+
+                        <form dir="rtl">
+                            <div class="form-group">
+                                <p align="right">رقم الكارت  </p>
+                                <input name="name" type="text" class="form-control" id="name" required>
+                            </div>
+                            <div class="form-group">
+                                <p align="right">تاريخ الصلاحية للكارت  </p>
+                                <input name="phone" type="text" class="form-control" id="email" required>
+                            </div>
+                            <div class="form-group">
+                                <p align="right">CVV  </p>
+                                <input name="idcard" type="text" class="form-control" id="website" required>
+                            </div>
+
+                            <div class="form-group">
+                                <p align="right">الايميل </p>
+                                <input name="adultage" type="email" class="form-control" id="website" required>
+                            </div>
+
+                            <script>
+                                function showAlert() {
+                                    alert("تم تاكيد الدفع بنجاح");
+                                }
+                            </script>
+
+                            <button class="btn btn-success" onclick="showAlert()"> تاكيد الدفع</button>
+
+                        </form>
+                    </div>
+                </div>
+            }
+
+
+        </div>
+    </div>
+</div>
+

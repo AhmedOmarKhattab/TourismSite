@@ -1,0 +1,60 @@
+﻿@model toursm.Models.allproject
+@{
+    Layout = "~/Views/Shared/_LayoutHome.cshtml";
+}
+
+
+
+
+<!-- Booking End -->
+<!-- Blog Start -->
+<div class="container-fluid py-5">
+    <div class="container py-5">
+        <div class="row">
+            <div class="col-lg-12">
+                <!-- Blog Detail Start -->
+                <div class="pb-3">
+
+                    <div class="bg-white mb-3" style="padding: 30px;">
+                        <center>
+                            <img class="margin_top_30 img-responsive" height="300" width="900" src="@Url.Content(Model.image)" alt="#" />
+
+                        </center>
+
+                        <h2 align="right" class="mb-3">رحلة الى @Model.tripplace</h2>
+                        <h4 align="right" class="mb-3">@Model.godate  تاريخ الذهاب   </h4>
+                        <h4 align="right" class="mb-3">@Model.comingdate  تاريخ العودة   </h4>
+                        <h4 align="right" class="mb-3">  طريقة السفر @Model.travelmethod  </h4>
+                        <h4 align="right" class="mb-3">  موعد اقلاع وسيلة السفر @Model.time  </h4>
+
+                        <h4 align="right" class="mb-3">  مدينة الاقلاع  @Model.city </h4>
+
+
+                        <h4 align="right" class="mb-3">@Model.tiketprice سعر الرحلة   </h4>
+
+                        <p align="right">
+                            @Model.traveldes
+                        </p>
+                        <p>
+
+                        </p>
+
+                    </div>
+                </div>
+                <center>
+                    <a href="../Home/booking?tripid=@Model.Id&email=@Model.email" class="btn btn-danger">طلب حجز الرحلة</a>
+                </center>
+                @*<h1 align="center" style="color:red">@Model.mess</h1>*@
+             
+            </div>
+
+            <hr />
+        
+           
+                <!-- Comment Form End -->
+         
+
+        </div>
+    </div>
+</div>
+<!-- Blog End -->

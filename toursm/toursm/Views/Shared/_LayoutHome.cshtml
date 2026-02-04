@@ -1,0 +1,126 @@
+﻿@model toursm.Models.allproject
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlueSky</title>
+    <link rel="stylesheet" href="~/Content/css/bootstrap.min.css">
+    <link rel="stylesheet" href="~/Content/css/style.css">
+    <link rel="stylesheet" href="~/Content/css/fontawesome.min.css">
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans|Roboto" rel="stylesheet">
+</head>
+<body>
+    <div id="header" class="header">
+        <nav class="navbar navbar-expand-lg navbar-light text-capitalize" dir="ltr">
+            <div class="container d-flex align-items-center justify-content-between">
+                <div class="d-flex align-items-center">
+                    <a class="navbar-brand" href="#">
+                        <img src="~/img/logo.PNG" width="70" height="70" />
+                    </a>
+                    <h3 class="ml-3" style="color:white">بلو اسكاى للسياحة</h3>
+                </div>
+                <div class="social-icons d-flex">
+                    <a href="#" class="nav-item nav-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="nav-item nav-link"><i class="fab fa-facebook"></i></a>
+                </div>
+                <div class="collapse navbar-collapse justify-content-between px-3" id="navbarCollapse">
+                    <div class="navbar-nav ml-auto py-0">
+                        <a href="~/Home/login" class="nav-item nav-link active">تسجيل خروج</a>
+                        <a href="~/Home/opin?email=@Model.email" class="nav-item nav-link">تقييم الخدمة</a>
+
+                        <a href="~/Home/opinList?email=@Model.email" class="nav-item nav-link">اراء العملاء</a>
+
+                        <a href="~/Home/bookingList?email=@Model.email" class="nav-item nav-link">طلبات العميل</a>
+                        <a href="~/Home/alltrips?email=@Model.email" class="nav-item nav-link">جميع الرحلات</a>
+                        <a href="~/Home/Index?email=@Model.email" class="nav-item nav-link">الرئيسية</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+
+    </div>
+    @RenderBody()
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-6 col-12">
+                    <div class="footer_blog_section">
+                        <img src="~/img/logo.PNG" width="70" height="70" />
+                        <p style="margin-top: 5px;">
+                            "مرحبًا بك في موقعنا للسياحة، حيث نقدم لك تجربة سفر لا تُنسى سواء كنت تفضل استكشاف المعالم السياحية في بلدك أو اكتشاف أفق جديدة في أرجاء العالم. نحن نؤمن بأهمية السفر والاستكشاف لتوسيع آفاقك وتجديد طاقتك.
+                            
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 col-12">
+                    <div class="item">
+                        <h4 class="text-uppercase">الروابط</h4>
+                        <ul>
+                            <a href="~/Home/login" class="nav-item nav-link active">تسجيل خروج</a>
+                            <a href="~/Home/bookingList?email=@Model.email" class="nav-item nav-link">طلبات العميل</a>
+                            <a href="alltrips?email=@Model.email" class="nav-item nav-link">جميع الرحلات</a>
+                            <a href="~/Home/Index?email=@Model.email" class="nav-item nav-link">الرئيسية</a>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-12">
+                    <div class="item">
+                        <h4 class="text-uppercase">معلومات الاتصال</h4>
+                        <p><strong>عنوان المكتب الرئيسي:</strong></p>
+                        <p><img src="~/Content/imgs/phone_icon.png" alt="#" />  شارع التحرير بجوار المتحف المصرى </p>
+                        <p><strong>خدمة العملاء:</strong></p>
+                        <p><img src="~/Content/imgs/location.png" alt="#" /> 01254844646</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-12">
+                    <div class="item">
+                        <h4 class="text-uppercase">اكتشف</h4>
+                        <ul>
+                            <li><a href="#">المساعدة</a></li>
+                            <li><a href="#">كيف يعمل</a></li>
+                            <li><a href="#">الاشتراك</a></li>
+                            <li><a href="#">اتصل بنا</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="copyright text-center">
+            <p>حقوق النشر محفوظة 2019  تصميم من قبل <a href="https://html.design">قوالب HTML مجانية</a></p>
+        </div>
+    </footer>
+
+    <script src="~/Content/js/jquery-3.3.1.min.js"></script>
+    <script src="~/Content/js/bootstrap.min.js"></script>
+    <script>
+        $(function () {
+
+            'use strict';
+
+            var winH = $(window).height();
+
+            $('header').height(winH);
+
+            $('header .container > div').css('top', (winH / 2) - ($('header .container > div').height() / 2));
+
+            $('.navbar ul li a.search').on('click', function (e) {
+                e.preventDefault();
+            });
+            $('.navbar a.search').on('click', function () {
+                $('.navbar form').fadeToggle();
+            });
+
+            $('.navbar ul.navbar-nav li a').on('click', function (e) {
+
+                var getAttr = $(this).attr('href');
+
+                e.preventDefault();
+                $('html').animate({ scrollTop: $(getAttr).offset().top }, 1000);
+            });
+        })
+    </script>
+</body>
+</html>

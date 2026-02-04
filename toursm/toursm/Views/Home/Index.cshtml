@@ -1,0 +1,95 @@
+﻿@model toursm.Models.allproject
+
+@{
+    Layout = "~/Views/Shared/_LayoutHome.cshtml";
+}
+
+
+
+<div id="home" class="slider">
+    <div id="main_slider" class="carousel slide" data-ride="carousel">
+        <ol class="carousel-indicators">
+            <li data-target="#main_slider" data-slide-to="0" class="active"></li>
+            <li data-target="#main_slider" data-slide-to="1"></li>
+            <li data-target="#main_slider" data-slide-to="2"></li>
+        </ol>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img class="d-block w-100" src="~/Content/imgs/slide1.jpg" alt="slider_img">
+                <div class="ovarlay_slide_cont">
+                    <h2>انشاء موقع الكترونى لادارة السياحة الدخلية و الخارجية عبر الانترنت</h2>
+                
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img class="d-block w-100" src="~/Content/imgs/slide1.jpg" alt="slider_img">
+                <div class="ovarlay_slide_cont">
+                    <h2>انشاء موقع الكترونى لادارة السياحة الدخلية و الخارجية عبر الانترنت</h2>
+
+                </div>
+            </div>
+        </div>
+        <a class="carousel-control-prev" href="#main_slider" role="button" data-slide="prev">
+            <img src="~/Content/imgs/left.png" alt="#" />
+        </a>
+        <a class="carousel-control-next" href="#main_slider" role="button" data-slide="next">
+            <img src="~/Content/imgs/right.png" alt="#" />
+        </a>
+    </div>
+</div>
+
+<div id="service" class="hiw_section layout_padding">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12">
+                <h3 align="center">خدمتنا</h3>
+            </div>
+            <div class="col-md-5">
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-8 service_blog">
+                <img class="margin_top_30 img-responsive" src="~/Content/imgs/Visa-No.03.jpg" height="200" width="800" alt="#" />
+                <h3 class="blog_head">حجز اونلاين</h3>
+            </div>
+            <div class="col-md-4 service_blog">
+                <img class="margin_top_30 img-responsive" src="~/Content/imgs/Capture.PNG" alt="#" />
+                <h3 class="blog_head">الاستعلامات</h3>
+            </div>
+            <div class="col-md-4 service_blog">
+
+                <img class="margin_top_30 img-responsive" src="~/Content/imgs/jjjjjjjjj.jpg" alt="#" />
+                <h3 class="blog_head">مراجعة البيانات</h3>
+            </div>
+            <div class="col-md-4 service_blog">
+                <img class="margin_top_30 img-responsive" src="~/Content/imgs/lead_original-min.jpg" alt="#" />
+                <h3 class="blog_head">الدفع الالكترونى</h3>
+            </div>
+            <div class="col-md-4 service_blog">
+                <img class="margin_top_30 img-responsive" src="~/Content/imgs/Riyadh.jpg" " alt="#" />
+                <h3 class="blog_head">السياحة الداخلية و الخارجية</h3>
+            </div>
+        </div>
+    </div>
+</div>
+<div id="hiw" class="hiw_section layout_padding" style="background: #1a2428;">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12">
+                <h3 class="white_font" align="center">انواع الرحلات</h3>
+            </div>
+          
+        </div>
+        <div class="row">
+           
+            <div class="col-md-6">
+               <a href="../Home/alltrips?email=@Model.email&triptype=رحلات داخلية "><h3 class="blog_head">رحلات داخلية</h3></a> 
+            </div>
+            <div class="col-md-6">
+                <a href="../Home/alltrips?email=@Model.email&triptype=رحلات خارجية "> <h3 class="blog_head">رحلات خارجية</h3></a>
+            </div>
+        </div>
+    </div>
+</div>
+
+

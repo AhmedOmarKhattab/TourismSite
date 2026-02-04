@@ -1,0 +1,85 @@
+﻿@model toursm.Models.customer
+
+@{
+    Layout = "~/Views/Shared/_LayoutLogin.cshtml";
+
+}
+
+
+@using (Html.BeginForm("signup", "Home", FormMethod.Post, new { name = "ss", enctype = "multipart/form-data" }))
+{
+
+    <div id="contact" class="hiw_section layout_padding" style="background: #eeefef;">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-7">
+                    <center>
+                        <img src="~/img/logo.PNG" width="100" height="100" />
+                    </center>
+                    <br />
+                    <h1 style="text-align:center">بلو اسكاى</h1>
+                    <br />
+                    <div style="display: flex; justify-content: center;">
+                        <!-- Facebook Icon -->
+                        <a href="https://www.facebook.com/YourPage" target="_blank" rel="noopener noreferrer" style="margin-right: 10px;">
+                            <i class="fab fa-facebook fa-3x"></i>
+                        </a>
+
+                        <!-- Instagram Icon -->
+                        <a href="https://www.instagram.com/YourPage" target="_blank" rel="noopener noreferrer" style="margin-left: 10px;">
+                            <i class="fab fa-instagram fa-3x"></i>
+                        </a>
+                    </div>
+
+                </div>
+                <div class="col-md-5">
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-7">
+                    <div class="contact-form">
+                        <form>
+                            <div class="form-group">
+                                <input type="text" dir="rtl" name="email" class="form-control p-4" placeholder="الايميل" required="required" />
+                            </div>
+                            <div class="form-group">
+                                <input type="text" dir="rtl" name="name" class="form-control p-4" placeholder="الاسم" required="required" />
+                            </div>
+                            <div class="form-group">
+                                <input type="text" dir="rtl" name="adress" class="form-control p-4" placeholder="العنوان" required="required" />
+                            </div>
+                            <div class="form-group">
+                                <input type="text" dir="rtl" name="phone" class="form-control p-4" placeholder="الهاتف" required="required" />
+                            </div>
+                            <div class="form-group">
+                                <input type="password" dir="rtl" name="password" class="form-control p-4" placeholder="كلمة المرور" required="required" />
+                            </div>
+
+                            <div>
+                                <button class="btn btn-primary btn-block py-3" type="submit">سجل حساب</button>
+                            </div>
+                        </form>
+                        <br /><br />
+                        You can sign up by    <a href="https://www.facebook.com/YourPage" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+
+                        <!-- Instagram Icon -->
+                        <a href="https://www.instagram.com/YourPage" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="login">To login press here</a>
+                    </div>
+                </div>
+                <div class="col-md-5 text_align_center">
+                    <img class="img-responsive" src="~/Content/imgs/png-clipart.png" height="500" alt="#" />
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+}
+
+

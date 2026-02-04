@@ -1,0 +1,41 @@
+﻿@model toursm.Models.allproject
+
+@{
+    Layout = "~/Views/Shared/_LayoutHome.cshtml";
+}
+
+@using (Html.BeginForm("addbook", "Home", FormMethod.Post, new { name = "ss", enctype = "multipart/form-data" }))
+{
+    @Html.HiddenFor(x => x.Id)
+    @Html.HiddenFor(x => x.email)
+    <div id="contact" class="hiw_section layout_padding" style="background: #eeefef;">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-7">
+                <h3 align="center">حجز الرحلة</h3>
+            </div>
+            <div class="col-md-5">
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-7">
+                <div class="contact-form">
+                    <form>
+                        <input dir="rtl" name="name" class="form-control" type="text" placeholder="الاسم" /><br />
+                        <input dir="rtl" name="phone" class="form-control" type="text" placeholder="الهاتف" /><br />
+                        <input dir="rtl" name="idcard" class="form-control" type="text" placeholder="الرقم القومى" /><br />
+                        <input dir="rtl" name="travelerNo" class="form-control" type="number" placeholder="عدد المسافرين"><br />
+                        <input dir="rtl" name="email" type="email" class="form-control" placeholder="الايميل"><br />
+                        <input type="submit" class="btn btn-primary" value="SEND">
+                    </form>
+                </div>
+            </div>
+            <div class="col-md-5 text_align_center">
+                <img class="img-responsive" src="~/Content/imgs/png-clipart.png" height="500" alt="#" />
+
+            </div>
+        </div>
+    </div>
+</div>
+    
+}

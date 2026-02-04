@@ -1,0 +1,55 @@
+﻿
+
+
+
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlueSky</title>
+    <link rel="stylesheet" href="~/Content/css/bootstrap.min.css">
+    <link rel="stylesheet" href="~/Content/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" integrity="sha512-wZ9eg4aZpQQVOWxW8qyxVtD1iq5FEDtLnA/fD94YmNrgv49eM8rH4k5C+FOpKLwAiOPLkA/kIetU5oGvQfbzNw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="~/Content/css/fontawesome.min.css">
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans|Roboto" rel="stylesheet">
+</head>
+<body>
+   
+    @RenderBody()
+   
+    <script src="~/Content/js/jquery-3.3.1.min.js"></script>
+    <script src="~/Content/js/bootstrap.min.js"></script>
+    <script>
+        $(function () {
+
+            'use strict';
+
+            var winH = $(window).height();
+
+            $('header').height(winH);
+
+            $('header .container > div').css('top', (winH / 2) - ($('header .container > div').height() / 2));
+
+            $('.navbar ul li a.search').on('click', function (e) {
+                e.preventDefault();
+            });
+            $('.navbar a.search').on('click', function () {
+                $('.navbar form').fadeToggle();
+            });
+
+            $('.navbar ul.navbar-nav li a').on('click', function (e) {
+
+                var getAttr = $(this).attr('href');
+
+                e.preventDefault();
+                $('html').animate({ scrollTop: $(getAttr).offset().top }, 1000);
+            });
+        })
+    </script>
+</body>
+</html>

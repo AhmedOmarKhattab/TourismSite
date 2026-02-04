@@ -1,0 +1,21 @@
+﻿@model toursm.Models.allproject
+
+@{
+    Layout = "~/Views/Shared/_LayoutHome.cshtml";
+}
+
+<br class="mb-4" />
+<div class="row" dir="rtl">
+    @foreach (var item in Model.opins)
+    {
+        <div class="col-12 mb-4">
+            <div class="alert alert-warning" style="text-align:center">
+                @item.name <br />
+                @item.opin1
+            </div>
+        </div>
+    }
+</div>
+
+
+
